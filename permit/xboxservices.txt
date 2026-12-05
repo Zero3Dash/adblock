@@ -3,7 +3,7 @@
 ! Description: Simple and small list with the most popular advertising, tracking, analytics and social advertising services
 ! Homepage: https://github.com/Zero3Dash/adblock/
 ! License: N/A
-! Source: https://raw.githubusercontent.com/Zero3Dash/adblock/refs/heads/main/permit/allowlist.txt
+! Source: https://raw.githubusercontent.com/Zero3Dash/adblock/refs/heads/main/permit/xboxservices.txt
 
 ! Type : Stable
 ! Entries : 12
