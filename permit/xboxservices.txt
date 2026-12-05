@@ -1,0 +1,26 @@
+! Title: zero3dash xbox services
+! Expires: 1 days
+! Description: Simple and small list with the most popular advertising, tracking, analytics and social advertising services
+! Homepage: https://github.com/Zero3Dash/adblock/
+! License: N/A
+! Source: https://raw.githubusercontent.com/Zero3Dash/adblock/refs/heads/main/permit/allowlist.txt
+
+! Type : Stable
+! Entries : 12
+! Updated On: 05-12-2026
+! Created by: zero3dash
+
+!============ MISC ===========
+
+||xbox^
+||xboxlive.com^
+||xbox.com^
+||xboxab.com^
+||microsoft.com^
+||xboxservices.com^
+||gamepass.com^
+||akamai.net^
+||bing.com^
+||msftconnecttest.com^
+||xbox.ipv6.microsoft.com^
+||delivery.mp.microsoft.com^
