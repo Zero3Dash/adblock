@@ -6,8 +6,8 @@
 ! Source: https://raw.githubusercontent.com/Zero3Dash/adblock/refs/heads/main/deny/blocklist.txt
 
 ! Type : Stable
-! Entries : 
-! Updated On: 29-12-2026
+! Entries : 3
+! Updated On: 31-12-2026
 ! Created by: zero3dash
 
 !============ MISC ===========
