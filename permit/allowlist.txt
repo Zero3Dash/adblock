@@ -6,8 +6,8 @@
 ! Source: https://raw.githubusercontent.com/Zero3Dash/adblock/refs/heads/main/permit/allowlist.txt
 
 ! Type : Stable
-! Entries : 25
-! Updated On: 16-12-2026
+! Entries : 26
+! Updated On: 02-01-2027
 ! Created by: zero3dash
 
 !============ MISC ===========
@@ -37,3 +37,4 @@
 ||yts.pw^
 ||z-library.biz^
 ||cisco.com^
+||cytv.click^
